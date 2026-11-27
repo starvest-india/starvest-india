@@ -1,16 +1,26 @@
-## Hi there 👋
+Starvest is an India-first platform designed to connect startup founders, innovators, and investors through a trusted and streamlined ecosystem.
 
-<!--
-**starvest-india/starvest-india** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Our mission is to simplify startup discovery, improve access to capital, and enable meaningful connections between entrepreneurs and investors.
 
-Here are some ideas to get you started:
+## Key Features
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Startup Discovery:** Explore startups, innovations, and investment opportunities.
+- **Founder & Investor Profiles:** Build professional identities and showcase expertise.
+- **Smart Matching:** Connect startups with investors based on interests and investment criteria.
+- **Fundraising Tools:** Manage pitch decks, investor interactions, and fundraising progress.
+- **Networking:** Facilitate professional connections, collaboration, and mentorship.
+- **Verification & Trust:** Promote transparency through verified profiles and credibility indicators.
+
+## Technology
+
+- **Mobile:** Flutter (planned)
+- **Platforms:** Android and iOS
+- **Architecture:** Scalable, secure, and modular
+
+## Project Status
+
+Starvest is currently under development. Features and technologies are subject to change as the platform evolves.
+
+## Vision
+
+To build a trusted ecosystem that makes innovation, entrepreneurship, and startup investment more accessible across India and beyond.
